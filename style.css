@@ -59,6 +59,11 @@ h3{
    font-family: 'Cursed Timer Ulil',sans-serif;
     margin-right: 10px;
 }
+.btn:hover{
+    background-color: #9AABD8;
+    color: white;
+    cursor: pointer;
+}
 
 .new-game{
     background-color:#BE123C;
