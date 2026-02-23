@@ -15,4 +15,5 @@ A dynamic, real-time basketball scoring application built with vanilla JavaScrip
 - **HTML5**: Semantic structure with inline event handlers
 - **CSS3**: Flexbox layout, custom fonts (Cursed Timer Ulil), and responsive styling
 - **JavaScript (ES6)**: DOM manipulation, event handling, and conditional logic
+![ScreenRecording2026-02-23015037-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/90a489f2-cad6-4abf-8243-df45bb88a8d7)
 
